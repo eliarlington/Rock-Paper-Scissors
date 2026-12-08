@@ -1,28 +1,32 @@
 humanScore = 0;
 computerScore = 0;
 
-function getComputerChoice(max) {
-    return Math.floor(Math.random() * max);
+function getComputerChoice() {
+    let choice = Math.floor(Math.random() * 3);
+
+    if (choice == 0) {
+        return "Rock";
+    }
+    else if (choice == 1) {
+        return "Paper";
+    }
+    else {
+        return "Scissors";
+    }
 }
 
-let computerChoice = getComputerChoice(3)
-
-if (computerChoice == 0) {
-    computerChoice = "Rock"
-    console.log(computerChoice);
-}
-else if (computerChoice == 1) {
-    computerChoice = "Paper"
-    console.log(computerChoice);
-}
-else if (computerChoice == 2) {
-    computerChoice = "Scissors"
-    console.log(computerChoice);
-}
+console.log(getComputerChoice());
 
 
-function getHumanChoice() {
-    return prompt("Choose: Rock, Paper or Scissors", "Input");
-}
 
-console.log(getHumanChoice())
+// function humanChoice() {
+//     return prompt("Choose: Rock, Paper or Scissors", "Rock");
+// }
+
+// console.log(humanChoice())
+
+// function playRound(getComputerChoice, humanChoice()) {
+//     return humanChoice().toLowerCase();
+// }
+
+// console.log(playRound)
