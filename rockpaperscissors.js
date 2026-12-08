@@ -14,19 +14,10 @@ function getComputerChoice() {
         return "Scissors";
     }
 }
-
 console.log(getComputerChoice());
 
+function getHumanChoice() {
+    return prompt("Choose: Rock, Paper or Scissors", "Rock");
+}
+console.log(getHumanChoice())
 
-
-// function humanChoice() {
-//     return prompt("Choose: Rock, Paper or Scissors", "Rock");
-// }
-
-// console.log(humanChoice())
-
-// function playRound(getComputerChoice, humanChoice()) {
-//     return humanChoice().toLowerCase();
-// }
-
-// console.log(playRound)
