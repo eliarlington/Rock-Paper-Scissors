@@ -19,12 +19,13 @@ function getHumanChoice() {
     return prompt("Choose: Rock, Paper or Scissors", "Scissors");
 }
 
-function playAround(computerChoice, humanChoice) {
+function playRound(computerChoice, humanChoice) {
     humanChoice = humanChoice.toLowerCase();
     console.log(humanChoice)
     console.log(computerChoice)
     if (computerChoice == "Rock" && humanChoice == "paper") {
         console.log("You win, Paper beats Rock!")
+
     }
     else if (computerChoice == "Paper" && humanChoice == "rock") {
         console.log("You lose! Paper beats Rock!")
@@ -44,9 +45,11 @@ function playAround(computerChoice, humanChoice) {
     else {
         console.log("Tie! Try again!")
     }
+
+
 }
 
 const humanSelection = getHumanChoice();
 const computerSelection = getComputerChoice();
 
-playAround(computerSelection, humanSelection);
+playRound(computerSelection, humanSelection);
