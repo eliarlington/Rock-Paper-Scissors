@@ -52,16 +52,27 @@ function playRound(computerChoice, humanChoice) {
     console.log("Score:\nYou: " + humanScore + " || Opponent: " + computerScore)
 }
 
+let humanScore = 0;
+let computerScore = 0;
+
 function playGame() {
 
-humanScore = 0;
-computerScore = 0;
+playRound(getComputerChoice(), getHumanChoice());
+playRound(getComputerChoice(), getHumanChoice());
+playRound(getComputerChoice(), getHumanChoice());
+playRound(getComputerChoice(), getHumanChoice());
+playRound(getComputerChoice(), getHumanChoice());
 
-playRound(getComputerChoice(), getHumanChoice());
-playRound(getComputerChoice(), getHumanChoice());
-playRound(getComputerChoice(), getHumanChoice());
-playRound(getComputerChoice(), getHumanChoice());
-playRound(getComputerChoice(), getHumanChoice());
+if (computerScore > humanScore) {
+    console.log("Computer wins " + computerScore + " to " + humanScore)
+}
+else if (computerScore < humanScore) {
+    console.log("You win! " + humanScore + " to " + computerScore)
+}
+else {
+    console.log("It's a tie!")
+}
+
 }
 
 playGame()
