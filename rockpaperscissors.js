@@ -1,5 +1,4 @@
-humanScore = 0;
-computerScore = 0;
+
 
 function getComputerChoice() {
     let choice = Math.floor(Math.random() * 3);
@@ -53,9 +52,19 @@ function playRound(computerChoice, humanChoice) {
     console.log("Score:\nYou: " + humanScore + " || Opponent: " + computerScore)
 }
 
-
+function playGame() {
 
 const humanSelection = getHumanChoice();
 const computerSelection = getComputerChoice();
 
+humanScore = 0;
+computerScore = 0;
+
 playRound(computerSelection, humanSelection);
+}
+
+playGame()
+playGame()
+playGame()
+playGame()
+playGame()
