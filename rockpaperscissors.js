@@ -54,17 +54,14 @@ function playRound(computerChoice, humanChoice) {
 
 function playGame() {
 
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
-
 humanScore = 0;
 computerScore = 0;
 
-playRound(computerSelection, humanSelection);
+playRound(getComputerChoice(), getHumanChoice());
+playRound(getComputerChoice(), getHumanChoice());
+playRound(getComputerChoice(), getHumanChoice());
+playRound(getComputerChoice(), getHumanChoice());
+playRound(getComputerChoice(), getHumanChoice());
 }
 
-playGame()
-playGame()
-playGame()
-playGame()
 playGame()
